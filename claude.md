@@ -882,7 +882,7 @@ Fix errors.
 
 Verify that navigation works.
 
-Verify that resource links work.
+Verify that resource links work
 
 Verify responsive layouts.
 
